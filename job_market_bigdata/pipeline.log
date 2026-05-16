@@ -1,0 +1,2528 @@
+2026-05-12 11:09:09,356 - INFO - Starting Indeed scraping...
+2026-05-12 11:09:09,358 - INFO - Searching for: data engineer
+2026-05-12 11:09:09,375 - INFO - Scraping page 1 for 'data engineer'
+2026-05-12 11:09:09,390 - INFO - Scraping Indeed: https://ma.indeed.com/jobs?q=data+engineer&l=Morocco
+2026-05-12 11:09:11,669 - ERROR - Error scraping search page: 403 Client Error: Forbidden for url: https://ma.indeed.com/jobs?q=data+engineer&l=Morocco
+2026-05-12 11:09:11,675 - INFO - Found 0 jobs for 'data engineer'
+2026-05-12 11:09:16,187 - INFO - Searching for: data scientist
+2026-05-12 11:09:16,188 - INFO - Scraping page 1 for 'data scientist'
+2026-05-12 11:09:16,188 - INFO - Scraping Indeed: https://ma.indeed.com/jobs?q=data+scientist&l=Morocco
+2026-05-12 11:09:17,480 - ERROR - Error scraping search page: 403 Client Error: Forbidden for url: https://ma.indeed.com/jobs?q=data+scientist&l=Morocco
+2026-05-12 11:09:17,485 - INFO - Found 0 jobs for 'data scientist'
+2026-05-12 11:09:24,477 - INFO - Searching for: machine learning engineer
+2026-05-12 11:09:24,477 - INFO - Scraping page 1 for 'machine learning engineer'
+2026-05-12 11:09:24,477 - INFO - Scraping Indeed: https://ma.indeed.com/jobs?q=machine+learning+engineer&l=Morocco
+2026-05-12 11:09:25,670 - ERROR - Error scraping search page: 403 Client Error: Forbidden for url: https://ma.indeed.com/jobs?q=machine+learning+engineer&l=Morocco
+2026-05-12 11:09:25,672 - INFO - Found 0 jobs for 'machine learning engineer'
+2026-05-12 11:09:30,695 - INFO - Searching for: ai engineer
+2026-05-12 11:09:30,697 - INFO - Scraping page 1 for 'ai engineer'
+2026-05-12 11:09:30,698 - INFO - Scraping Indeed: https://ma.indeed.com/jobs?q=ai+engineer&l=Morocco
+2026-05-12 11:09:32,221 - ERROR - Error scraping search page: 403 Client Error: Forbidden for url: https://ma.indeed.com/jobs?q=ai+engineer&l=Morocco
+2026-05-12 11:09:32,224 - INFO - Found 0 jobs for 'ai engineer'
+2026-05-12 11:09:39,005 - INFO - Searching for: python developer
+2026-05-12 11:09:39,009 - INFO - Scraping page 1 for 'python developer'
+2026-05-12 11:09:39,010 - INFO - Scraping Indeed: https://ma.indeed.com/jobs?q=python+developer&l=Morocco
+2026-05-12 11:09:40,261 - ERROR - Error scraping search page: 403 Client Error: Forbidden for url: https://ma.indeed.com/jobs?q=python+developer&l=Morocco
+2026-05-12 11:09:40,263 - INFO - Found 0 jobs for 'python developer'
+2026-05-12 11:09:45,224 - INFO - Searching for: data analyst
+2026-05-12 11:09:45,225 - INFO - Scraping page 1 for 'data analyst'
+2026-05-12 11:09:45,226 - INFO - Scraping Indeed: https://ma.indeed.com/jobs?q=data+analyst&l=Morocco
+2026-05-12 11:09:46,672 - ERROR - Error scraping search page: 403 Client Error: Forbidden for url: https://ma.indeed.com/jobs?q=data+analyst&l=Morocco
+2026-05-12 11:09:46,693 - INFO - Found 0 jobs for 'data analyst'
+2026-05-12 11:09:53,652 - INFO - Searching for: big data engineer
+2026-05-12 11:09:53,655 - INFO - Scraping page 1 for 'big data engineer'
+2026-05-12 11:09:53,657 - INFO - Scraping Indeed: https://ma.indeed.com/jobs?q=big+data+engineer&l=Morocco
+2026-05-12 11:09:54,947 - ERROR - Error scraping search page: 403 Client Error: Forbidden for url: https://ma.indeed.com/jobs?q=big+data+engineer&l=Morocco
+2026-05-12 11:09:54,954 - INFO - Found 0 jobs for 'big data engineer'
+2026-05-12 11:09:59,299 - INFO - Searching for: ml engineer
+2026-05-12 11:09:59,311 - INFO - Scraping page 1 for 'ml engineer'
+2026-05-12 11:09:59,311 - INFO - Scraping Indeed: https://ma.indeed.com/jobs?q=ml+engineer&l=Morocco
+2026-05-12 11:10:00,768 - ERROR - Error scraping search page: 403 Client Error: Forbidden for url: https://ma.indeed.com/jobs?q=ml+engineer&l=Morocco
+2026-05-12 11:10:00,780 - INFO - Found 0 jobs for 'ml engineer'
+2026-05-12 11:10:04,108 - INFO - Searching for: ai/ml engineer
+2026-05-12 11:10:04,122 - INFO - Scraping page 1 for 'ai/ml engineer'
+2026-05-12 11:10:04,145 - INFO - Scraping Indeed: https://ma.indeed.com/jobs?q=ai/ml+engineer&l=Morocco
+2026-05-12 11:10:06,654 - ERROR - Error scraping search page: 403 Client Error: Forbidden for url: https://ma.indeed.com/jobs?q=ai/ml+engineer&l=Morocco
+2026-05-12 11:10:06,660 - INFO - Found 0 jobs for 'ai/ml engineer'
+2026-05-12 11:10:10,421 - INFO - Searching for: deep learning engineer
+2026-05-12 11:10:10,423 - INFO - Scraping page 1 for 'deep learning engineer'
+2026-05-12 11:10:10,424 - INFO - Scraping Indeed: https://ma.indeed.com/jobs?q=deep+learning+engineer&l=Morocco
+2026-05-12 11:10:11,753 - ERROR - Error scraping search page: 403 Client Error: Forbidden for url: https://ma.indeed.com/jobs?q=deep+learning+engineer&l=Morocco
+2026-05-12 11:10:11,757 - INFO - Found 0 jobs for 'deep learning engineer'
+2026-05-12 11:10:18,552 - WARNING - No jobs found from Indeed
+2026-05-12 11:10:18,561 - INFO - Starting LinkedIn scraping...
+2026-05-12 11:10:18,563 - INFO - Searching for: data engineer
+2026-05-12 11:10:18,603 - INFO - Scraping page 1 for 'data engineer'
+2026-05-12 11:10:18,655 - INFO - Scraping LinkedIn: https://www.linkedin.com/jobs/search/?keywords=data%20engineer&location=Morocco
+2026-05-12 11:14:35,768 - INFO - Scraping page 2 for 'data engineer'
+2026-05-12 11:14:35,770 - INFO - Scraping LinkedIn: https://www.linkedin.com/jobs/search/?keywords=data%20engineer&location=Morocco&start=25
+2026-05-12 11:23:37,851 - ERROR - Error extracting job details from https://ma.linkedin.com/jobs/view/data-engineer-exp%C3%A9riment%C3%A9-at-arra-engineering-4307269812?position=43&pageNum=0&refId=riJc5VivZLSgyR9SZyaF2w%3D%3D&trackingId=FjSuEgHDJSzsmJ1MqpbBfA%3D%3D: ('Connection aborted.', ConnectionResetError(10054, 'Une connexion existante a dû être fermée par l’hôte distant', None, 10054, None))
+2026-05-12 11:23:43,079 - ERROR - Error extracting job details from https://ma.linkedin.com/jobs/view/d%C3%A9veloppeur-data-talend-h-f-at-dcs-easyware-4407818391?position=44&pageNum=0&refId=riJc5VivZLSgyR9SZyaF2w%3D%3D&trackingId=wA0ZQF5DlKVvHwTRNuuGiQ%3D%3D: HTTPSConnectionPool(host='ma.linkedin.com', port=443): Max retries exceeded with url: /jobs/view/d%C3%A9veloppeur-data-talend-h-f-at-dcs-easyware-4407818391?position=44&pageNum=0&refId=riJc5VivZLSgyR9SZyaF2w%3D%3D&trackingId=wA0ZQF5DlKVvHwTRNuuGiQ%3D%3D (Caused by NameResolutionError("HTTPSConnection(host='ma.linkedin.com', port=443): Failed to resolve 'ma.linkedin.com' ([Errno 11001] getaddrinfo failed)"))
+2026-05-12 11:23:44,279 - ERROR - Error extracting job details from https://ma.linkedin.com/jobs/view/consultants-data-po-data-analyst-at-brome-consulting-technology-4400429150?position=45&pageNum=0&refId=riJc5VivZLSgyR9SZyaF2w%3D%3D&trackingId=HbQ0182fIMe4%2BLsiVlVSlA%3D%3D: HTTPSConnectionPool(host='ma.linkedin.com', port=443): Max retries exceeded with url: /jobs/view/consultants-data-po-data-analyst-at-brome-consulting-technology-4400429150?position=45&pageNum=0&refId=riJc5VivZLSgyR9SZyaF2w%3D%3D&trackingId=HbQ0182fIMe4%2BLsiVlVSlA%3D%3D (Caused by NameResolutionError("HTTPSConnection(host='ma.linkedin.com', port=443): Failed to resolve 'ma.linkedin.com' ([Errno 11001] getaddrinfo failed)"))
+2026-05-12 11:23:46,879 - ERROR - Error extracting job details from https://ma.linkedin.com/jobs/view/data-analyst-at-bnp-paribas-4407476168?position=46&pageNum=0&refId=riJc5VivZLSgyR9SZyaF2w%3D%3D&trackingId=oVnD%2FMywYDLy8BTrVa8JdQ%3D%3D: HTTPSConnectionPool(host='ma.linkedin.com', port=443): Max retries exceeded with url: /jobs/view/data-analyst-at-bnp-paribas-4407476168?position=46&pageNum=0&refId=riJc5VivZLSgyR9SZyaF2w%3D%3D&trackingId=oVnD%2FMywYDLy8BTrVa8JdQ%3D%3D (Caused by NameResolutionError("HTTPSConnection(host='ma.linkedin.com', port=443): Failed to resolve 'ma.linkedin.com' ([Errno 11001] getaddrinfo failed)"))
+2026-05-12 11:23:48,773 - ERROR - Error extracting job details from https://ma.linkedin.com/jobs/view/data-engineer-%E2%80%93-ia-mlops-at-arra-engineering-4381770063?position=47&pageNum=0&refId=riJc5VivZLSgyR9SZyaF2w%3D%3D&trackingId=%2BIWIB%2FrmUof%2FfOzLhGIOcQ%3D%3D: HTTPSConnectionPool(host='ma.linkedin.com', port=443): Max retries exceeded with url: /jobs/view/data-engineer-%E2%80%93-ia-mlops-at-arra-engineering-4381770063?position=47&pageNum=0&refId=riJc5VivZLSgyR9SZyaF2w%3D%3D&trackingId=%2BIWIB%2FrmUof%2FfOzLhGIOcQ%3D%3D (Caused by NameResolutionError("HTTPSConnection(host='ma.linkedin.com', port=443): Failed to resolve 'ma.linkedin.com' ([Errno 11001] getaddrinfo failed)"))
+2026-05-12 11:23:51,522 - ERROR - Error extracting job details from https://ma.linkedin.com/jobs/view/data-engineer-s%C3%A9nior-data-platform-at-alten-4372607238?position=48&pageNum=0&refId=riJc5VivZLSgyR9SZyaF2w%3D%3D&trackingId=NEanFndH30vJ7PRq3NJzjg%3D%3D: HTTPSConnectionPool(host='ma.linkedin.com', port=443): Max retries exceeded with url: /jobs/view/data-engineer-s%C3%A9nior-data-platform-at-alten-4372607238?position=48&pageNum=0&refId=riJc5VivZLSgyR9SZyaF2w%3D%3D&trackingId=NEanFndH30vJ7PRq3NJzjg%3D%3D (Caused by NameResolutionError("HTTPSConnection(host='ma.linkedin.com', port=443): Failed to resolve 'ma.linkedin.com' ([Errno 11001] getaddrinfo failed)"))
+2026-05-12 11:23:54,355 - ERROR - Error extracting job details from https://ma.linkedin.com/jobs/view/me-engineer-at-aptiv-4378627220?position=49&pageNum=0&refId=riJc5VivZLSgyR9SZyaF2w%3D%3D&trackingId=c3eD%2BzPKo6QvthoQBkpvIA%3D%3D: HTTPSConnectionPool(host='ma.linkedin.com', port=443): Max retries exceeded with url: /jobs/view/me-engineer-at-aptiv-4378627220?position=49&pageNum=0&refId=riJc5VivZLSgyR9SZyaF2w%3D%3D&trackingId=c3eD%2BzPKo6QvthoQBkpvIA%3D%3D (Caused by NameResolutionError("HTTPSConnection(host='ma.linkedin.com', port=443): Failed to resolve 'ma.linkedin.com' ([Errno 11001] getaddrinfo failed)"))
+2026-05-12 11:23:55,438 - ERROR - Error extracting job details from https://ma.linkedin.com/jobs/view/data-analytics-data-analyst-casablanca-at-infomineo-4412909220?position=50&pageNum=0&refId=riJc5VivZLSgyR9SZyaF2w%3D%3D&trackingId=k%2Bfta2IbfiexEwdMN2OSaw%3D%3D: HTTPSConnectionPool(host='ma.linkedin.com', port=443): Max retries exceeded with url: /jobs/view/data-analytics-data-analyst-casablanca-at-infomineo-4412909220?position=50&pageNum=0&refId=riJc5VivZLSgyR9SZyaF2w%3D%3D&trackingId=k%2Bfta2IbfiexEwdMN2OSaw%3D%3D (Caused by NameResolutionError("HTTPSConnection(host='ma.linkedin.com', port=443): Failed to resolve 'ma.linkedin.com' ([Errno 11001] getaddrinfo failed)"))
+2026-05-12 11:23:57,214 - ERROR - Error extracting job details from https://ma.linkedin.com/jobs/view/data-engineer-at-capgemini-engineering-4375825388?position=51&pageNum=0&refId=riJc5VivZLSgyR9SZyaF2w%3D%3D&trackingId=RzJPrgZpvYzkLN0Mc4M3HA%3D%3D: HTTPSConnectionPool(host='ma.linkedin.com', port=443): Max retries exceeded with url: /jobs/view/data-engineer-at-capgemini-engineering-4375825388?position=51&pageNum=0&refId=riJc5VivZLSgyR9SZyaF2w%3D%3D&trackingId=RzJPrgZpvYzkLN0Mc4M3HA%3D%3D (Caused by NameResolutionError("HTTPSConnection(host='ma.linkedin.com', port=443): Failed to resolve 'ma.linkedin.com' ([Errno 11001] getaddrinfo failed)"))
+2026-05-12 11:23:58,936 - ERROR - Error extracting job details from https://ma.linkedin.com/jobs/view/it-data-analyst-intern-at-smollan-4400235818?position=52&pageNum=0&refId=riJc5VivZLSgyR9SZyaF2w%3D%3D&trackingId=paoEKYS9%2FJj%2BwDdL8Gau4A%3D%3D: HTTPSConnectionPool(host='ma.linkedin.com', port=443): Max retries exceeded with url: /jobs/view/it-data-analyst-intern-at-smollan-4400235818?position=52&pageNum=0&refId=riJc5VivZLSgyR9SZyaF2w%3D%3D&trackingId=paoEKYS9%2FJj%2BwDdL8Gau4A%3D%3D (Caused by NameResolutionError("HTTPSConnection(host='ma.linkedin.com', port=443): Failed to resolve 'ma.linkedin.com' ([Errno 11001] getaddrinfo failed)"))
+2026-05-12 11:24:01,029 - ERROR - Error extracting job details from https://ma.linkedin.com/jobs/view/senior-data-engineer-h-f-at-devoteam-4327693470?position=53&pageNum=0&refId=riJc5VivZLSgyR9SZyaF2w%3D%3D&trackingId=aIj1uSqwT7KCF07Cb0eH4w%3D%3D: HTTPSConnectionPool(host='ma.linkedin.com', port=443): Max retries exceeded with url: /jobs/view/senior-data-engineer-h-f-at-devoteam-4327693470?position=53&pageNum=0&refId=riJc5VivZLSgyR9SZyaF2w%3D%3D&trackingId=aIj1uSqwT7KCF07Cb0eH4w%3D%3D (Caused by NameResolutionError("HTTPSConnection(host='ma.linkedin.com', port=443): Failed to resolve 'ma.linkedin.com' ([Errno 11001] getaddrinfo failed)"))
+2026-05-12 11:24:02,527 - ERROR - Error extracting job details from https://ma.linkedin.com/jobs/view/data-engineer-gcp-pub-sub-dbt-at-alten-4406496349?position=54&pageNum=0&refId=riJc5VivZLSgyR9SZyaF2w%3D%3D&trackingId=i%2B3LqyuOCwsjJoDyBu2xtA%3D%3D: HTTPSConnectionPool(host='ma.linkedin.com', port=443): Max retries exceeded with url: /jobs/view/data-engineer-gcp-pub-sub-dbt-at-alten-4406496349?position=54&pageNum=0&refId=riJc5VivZLSgyR9SZyaF2w%3D%3D&trackingId=i%2B3LqyuOCwsjJoDyBu2xtA%3D%3D (Caused by NameResolutionError("HTTPSConnection(host='ma.linkedin.com', port=443): Failed to resolve 'ma.linkedin.com' ([Errno 11001] getaddrinfo failed)"))
+2026-05-12 11:24:04,691 - ERROR - Error extracting job details from https://ma.linkedin.com/jobs/view/lead-data-engineer-at-cih-bank-4317101767?position=55&pageNum=0&refId=riJc5VivZLSgyR9SZyaF2w%3D%3D&trackingId=y4UiKx349MaviKZJA3XvUA%3D%3D: HTTPSConnectionPool(host='ma.linkedin.com', port=443): Max retries exceeded with url: /jobs/view/lead-data-engineer-at-cih-bank-4317101767?position=55&pageNum=0&refId=riJc5VivZLSgyR9SZyaF2w%3D%3D&trackingId=y4UiKx349MaviKZJA3XvUA%3D%3D (Caused by NameResolutionError("HTTPSConnection(host='ma.linkedin.com', port=443): Failed to resolve 'ma.linkedin.com' ([Errno 11001] getaddrinfo failed)"))
+2026-05-12 11:24:07,470 - ERROR - Error extracting job details from https://ma.linkedin.com/jobs/view/ad-software-engineer-junior-h-f-at-stellantis-4328711060?position=56&pageNum=0&refId=riJc5VivZLSgyR9SZyaF2w%3D%3D&trackingId=pYC4IMqcW0Qm8VJIvA6Cyw%3D%3D: HTTPSConnectionPool(host='ma.linkedin.com', port=443): Max retries exceeded with url: /jobs/view/ad-software-engineer-junior-h-f-at-stellantis-4328711060?position=56&pageNum=0&refId=riJc5VivZLSgyR9SZyaF2w%3D%3D&trackingId=pYC4IMqcW0Qm8VJIvA6Cyw%3D%3D (Caused by NameResolutionError("HTTPSConnection(host='ma.linkedin.com', port=443): Failed to resolve 'ma.linkedin.com' ([Errno 11001] getaddrinfo failed)"))
+2026-05-12 11:24:09,506 - ERROR - Error extracting job details from https://ma.linkedin.com/jobs/view/consultant-senior-data-bi-engineer-at-neosoft-4407198411?position=57&pageNum=0&refId=riJc5VivZLSgyR9SZyaF2w%3D%3D&trackingId=Oz089b4LHEsAPi3%2FXqP3ag%3D%3D: HTTPSConnectionPool(host='ma.linkedin.com', port=443): Max retries exceeded with url: /jobs/view/consultant-senior-data-bi-engineer-at-neosoft-4407198411?position=57&pageNum=0&refId=riJc5VivZLSgyR9SZyaF2w%3D%3D&trackingId=Oz089b4LHEsAPi3%2FXqP3ag%3D%3D (Caused by NameResolutionError("HTTPSConnection(host='ma.linkedin.com', port=443): Failed to resolve 'ma.linkedin.com' ([Errno 11001] getaddrinfo failed)"))
+2026-05-12 11:24:18,278 - INFO - Found 99 jobs for 'data engineer'
+2026-05-12 11:24:25,546 - INFO - Searching for: data scientist
+2026-05-12 11:24:25,729 - INFO - Scraping page 1 for 'data scientist'
+2026-05-12 11:24:25,813 - INFO - Scraping LinkedIn: https://www.linkedin.com/jobs/search/?keywords=data%20scientist&location=Morocco
+2026-05-12 11:24:25,987 - ERROR - Error scraping search page: HTTPSConnectionPool(host='www.linkedin.com', port=443): Max retries exceeded with url: /jobs/search/?keywords=data%20scientist&location=Morocco (Caused by NameResolutionError("HTTPSConnection(host='www.linkedin.com', port=443): Failed to resolve 'www.linkedin.com' ([Errno 11001] getaddrinfo failed)"))
+2026-05-12 11:24:26,153 - INFO - Found 0 jobs for 'data scientist'
+2026-05-12 11:24:32,075 - INFO - Searching for: machine learning engineer
+2026-05-12 11:24:32,140 - INFO - Scraping page 1 for 'machine learning engineer'
+2026-05-12 11:24:32,223 - INFO - Scraping LinkedIn: https://www.linkedin.com/jobs/search/?keywords=machine%20learning%20engineer&location=Morocco
+2026-05-12 11:24:32,275 - ERROR - Error scraping search page: HTTPSConnectionPool(host='www.linkedin.com', port=443): Max retries exceeded with url: /jobs/search/?keywords=machine%20learning%20engineer&location=Morocco (Caused by NameResolutionError("HTTPSConnection(host='www.linkedin.com', port=443): Failed to resolve 'www.linkedin.com' ([Errno 11001] getaddrinfo failed)"))
+2026-05-12 11:24:32,363 - INFO - Found 0 jobs for 'machine learning engineer'
+2026-05-12 11:24:38,265 - INFO - Searching for: ai engineer
+2026-05-12 11:24:38,266 - INFO - Scraping page 1 for 'ai engineer'
+2026-05-12 11:24:38,266 - INFO - Scraping LinkedIn: https://www.linkedin.com/jobs/search/?keywords=ai%20engineer&location=Morocco
+2026-05-12 11:24:38,269 - ERROR - Error scraping search page: HTTPSConnectionPool(host='www.linkedin.com', port=443): Max retries exceeded with url: /jobs/search/?keywords=ai%20engineer&location=Morocco (Caused by NameResolutionError("HTTPSConnection(host='www.linkedin.com', port=443): Failed to resolve 'www.linkedin.com' ([Errno 11001] getaddrinfo failed)"))
+2026-05-12 11:24:38,270 - INFO - Found 0 jobs for 'ai engineer'
+2026-05-12 11:24:47,953 - INFO - Searching for: python developer
+2026-05-12 11:24:47,960 - INFO - Scraping page 1 for 'python developer'
+2026-05-12 11:24:48,072 - INFO - Scraping LinkedIn: https://www.linkedin.com/jobs/search/?keywords=python%20developer&location=Morocco
+2026-05-12 11:24:48,107 - ERROR - Error scraping search page: HTTPSConnectionPool(host='www.linkedin.com', port=443): Max retries exceeded with url: /jobs/search/?keywords=python%20developer&location=Morocco (Caused by NameResolutionError("HTTPSConnection(host='www.linkedin.com', port=443): Failed to resolve 'www.linkedin.com' ([Errno 11001] getaddrinfo failed)"))
+2026-05-12 11:24:48,113 - INFO - Found 0 jobs for 'python developer'
+2026-05-12 11:24:56,982 - INFO - Searching for: data analyst
+2026-05-12 11:24:57,011 - INFO - Scraping page 1 for 'data analyst'
+2026-05-12 11:24:57,041 - INFO - Scraping LinkedIn: https://www.linkedin.com/jobs/search/?keywords=data%20analyst&location=Morocco
+2026-05-12 11:24:57,051 - ERROR - Error scraping search page: HTTPSConnectionPool(host='www.linkedin.com', port=443): Max retries exceeded with url: /jobs/search/?keywords=data%20analyst&location=Morocco (Caused by NameResolutionError("HTTPSConnection(host='www.linkedin.com', port=443): Failed to resolve 'www.linkedin.com' ([Errno 11001] getaddrinfo failed)"))
+2026-05-12 11:24:57,070 - INFO - Found 0 jobs for 'data analyst'
+2026-05-12 11:25:06,273 - INFO - Searching for: big data engineer
+2026-05-12 11:25:06,303 - INFO - Scraping page 1 for 'big data engineer'
+2026-05-12 11:25:06,311 - INFO - Scraping LinkedIn: https://www.linkedin.com/jobs/search/?keywords=big%20data%20engineer&location=Morocco
+2026-05-12 11:25:06,358 - ERROR - Error scraping search page: HTTPSConnectionPool(host='www.linkedin.com', port=443): Max retries exceeded with url: /jobs/search/?keywords=big%20data%20engineer&location=Morocco (Caused by NameResolutionError("HTTPSConnection(host='www.linkedin.com', port=443): Failed to resolve 'www.linkedin.com' ([Errno 11001] getaddrinfo failed)"))
+2026-05-12 11:25:06,402 - INFO - Found 0 jobs for 'big data engineer'
+2026-05-12 11:25:14,964 - INFO - Searching for: ml engineer
+2026-05-12 11:25:14,966 - INFO - Scraping page 1 for 'ml engineer'
+2026-05-12 11:25:14,967 - INFO - Scraping LinkedIn: https://www.linkedin.com/jobs/search/?keywords=ml%20engineer&location=Morocco
+2026-05-12 11:25:14,971 - ERROR - Error scraping search page: HTTPSConnectionPool(host='www.linkedin.com', port=443): Max retries exceeded with url: /jobs/search/?keywords=ml%20engineer&location=Morocco (Caused by NameResolutionError("HTTPSConnection(host='www.linkedin.com', port=443): Failed to resolve 'www.linkedin.com' ([Errno 11001] getaddrinfo failed)"))
+2026-05-12 11:25:14,972 - INFO - Found 0 jobs for 'ml engineer'
+2026-05-12 11:25:23,291 - INFO - Searching for: ai/ml engineer
+2026-05-12 11:25:23,294 - INFO - Scraping page 1 for 'ai/ml engineer'
+2026-05-12 11:25:23,295 - INFO - Scraping LinkedIn: https://www.linkedin.com/jobs/search/?keywords=ai/ml%20engineer&location=Morocco
+2026-05-12 11:25:23,304 - ERROR - Error scraping search page: HTTPSConnectionPool(host='www.linkedin.com', port=443): Max retries exceeded with url: /jobs/search/?keywords=ai/ml%20engineer&location=Morocco (Caused by NameResolutionError("HTTPSConnection(host='www.linkedin.com', port=443): Failed to resolve 'www.linkedin.com' ([Errno 11001] getaddrinfo failed)"))
+2026-05-12 11:25:23,313 - INFO - Found 0 jobs for 'ai/ml engineer'
+2026-05-12 11:25:31,037 - INFO - Searching for: deep learning engineer
+2026-05-12 11:25:31,038 - INFO - Scraping page 1 for 'deep learning engineer'
+2026-05-12 11:25:31,038 - INFO - Scraping LinkedIn: https://www.linkedin.com/jobs/search/?keywords=deep%20learning%20engineer&location=Morocco
+2026-05-12 11:25:31,041 - ERROR - Error scraping search page: HTTPSConnectionPool(host='www.linkedin.com', port=443): Max retries exceeded with url: /jobs/search/?keywords=deep%20learning%20engineer&location=Morocco (Caused by NameResolutionError("HTTPSConnection(host='www.linkedin.com', port=443): Failed to resolve 'www.linkedin.com' ([Errno 11001] getaddrinfo failed)"))
+2026-05-12 11:25:31,041 - INFO - Found 0 jobs for 'deep learning engineer'
+2026-05-12 11:25:42,915 - INFO - Saved 99 LinkedIn jobs to bronze layer
+2026-05-12 11:25:42,928 - INFO - Starting Rekrute scraping...
+2026-05-12 11:25:42,961 - INFO - Searching for: data engineer
+2026-05-12 11:25:42,975 - INFO - Scraping page 1 for 'data engineer'
+2026-05-12 11:25:42,979 - INFO - Scraping Rekrute: https://www.rekrute.com/offres.html?q=data+engineer&p=1
+2026-05-12 11:25:43,001 - ERROR - Error scraping search page: HTTPSConnectionPool(host='www.rekrute.com', port=443): Max retries exceeded with url: /offres.html?q=data+engineer&p=1 (Caused by NameResolutionError("HTTPSConnection(host='www.rekrute.com', port=443): Failed to resolve 'www.rekrute.com' ([Errno 11001] getaddrinfo failed)"))
+2026-05-12 11:25:43,020 - INFO - Found 0 jobs for 'data engineer'
+2026-05-12 11:25:49,226 - INFO - Searching for: data scientist
+2026-05-12 11:25:49,227 - INFO - Scraping page 1 for 'data scientist'
+2026-05-12 11:25:49,227 - INFO - Scraping Rekrute: https://www.rekrute.com/offres.html?q=data+scientist&p=1
+2026-05-12 11:25:49,231 - ERROR - Error scraping search page: HTTPSConnectionPool(host='www.rekrute.com', port=443): Max retries exceeded with url: /offres.html?q=data+scientist&p=1 (Caused by NameResolutionError("HTTPSConnection(host='www.rekrute.com', port=443): Failed to resolve 'www.rekrute.com' ([Errno 11001] getaddrinfo failed)"))
+2026-05-12 11:25:49,234 - INFO - Found 0 jobs for 'data scientist'
+2026-05-12 11:25:54,370 - INFO - Searching for: machine learning engineer
+2026-05-12 11:25:54,384 - INFO - Scraping page 1 for 'machine learning engineer'
+2026-05-12 11:25:54,430 - INFO - Scraping Rekrute: https://www.rekrute.com/offres.html?q=machine+learning+engineer&p=1
+2026-05-12 11:25:54,499 - ERROR - Error scraping search page: HTTPSConnectionPool(host='www.rekrute.com', port=443): Max retries exceeded with url: /offres.html?q=machine+learning+engineer&p=1 (Caused by NameResolutionError("HTTPSConnection(host='www.rekrute.com', port=443): Failed to resolve 'www.rekrute.com' ([Errno 11001] getaddrinfo failed)"))
+2026-05-12 11:25:54,571 - INFO - Found 0 jobs for 'machine learning engineer'
+2026-05-12 11:26:00,301 - INFO - Searching for: ai engineer
+2026-05-12 11:26:00,318 - INFO - Scraping page 1 for 'ai engineer'
+2026-05-12 11:26:00,332 - INFO - Scraping Rekrute: https://www.rekrute.com/offres.html?q=ai+engineer&p=1
+2026-05-12 11:26:00,414 - ERROR - Error scraping search page: HTTPSConnectionPool(host='www.rekrute.com', port=443): Max retries exceeded with url: /offres.html?q=ai+engineer&p=1 (Caused by NameResolutionError("HTTPSConnection(host='www.rekrute.com', port=443): Failed to resolve 'www.rekrute.com' ([Errno 11001] getaddrinfo failed)"))
+2026-05-12 11:26:00,497 - INFO - Found 0 jobs for 'ai engineer'
+2026-05-12 11:26:04,490 - INFO - Searching for: python developer
+2026-05-12 11:26:04,491 - INFO - Scraping page 1 for 'python developer'
+2026-05-12 11:26:04,491 - INFO - Scraping Rekrute: https://www.rekrute.com/offres.html?q=python+developer&p=1
+2026-05-12 11:26:04,496 - ERROR - Error scraping search page: HTTPSConnectionPool(host='www.rekrute.com', port=443): Max retries exceeded with url: /offres.html?q=python+developer&p=1 (Caused by NameResolutionError("HTTPSConnection(host='www.rekrute.com', port=443): Failed to resolve 'www.rekrute.com' ([Errno 11001] getaddrinfo failed)"))
+2026-05-12 11:26:04,497 - INFO - Found 0 jobs for 'python developer'
+2026-05-12 11:26:07,673 - INFO - Searching for: data analyst
+2026-05-12 11:26:07,674 - INFO - Scraping page 1 for 'data analyst'
+2026-05-12 11:26:07,675 - INFO - Scraping Rekrute: https://www.rekrute.com/offres.html?q=data+analyst&p=1
+2026-05-12 11:26:07,684 - ERROR - Error scraping search page: HTTPSConnectionPool(host='www.rekrute.com', port=443): Max retries exceeded with url: /offres.html?q=data+analyst&p=1 (Caused by NameResolutionError("HTTPSConnection(host='www.rekrute.com', port=443): Failed to resolve 'www.rekrute.com' ([Errno 11001] getaddrinfo failed)"))
+2026-05-12 11:26:07,688 - INFO - Found 0 jobs for 'data analyst'
+2026-05-12 11:26:12,749 - INFO - Searching for: big data engineer
+2026-05-12 11:26:12,750 - INFO - Scraping page 1 for 'big data engineer'
+2026-05-12 11:26:12,751 - INFO - Scraping Rekrute: https://www.rekrute.com/offres.html?q=big+data+engineer&p=1
+2026-05-12 11:26:13,183 - ERROR - Error scraping search page: HTTPSConnectionPool(host='www.rekrute.com', port=443): Max retries exceeded with url: /offres.html?q=big+data+engineer&p=1 (Caused by NameResolutionError("HTTPSConnection(host='www.rekrute.com', port=443): Failed to resolve 'www.rekrute.com' ([Errno 11001] getaddrinfo failed)"))
+2026-05-12 11:26:13,183 - INFO - Found 0 jobs for 'big data engineer'
+2026-05-12 11:26:19,449 - INFO - Searching for: ml engineer
+2026-05-12 11:26:19,451 - INFO - Scraping page 1 for 'ml engineer'
+2026-05-12 11:26:19,454 - INFO - Scraping Rekrute: https://www.rekrute.com/offres.html?q=ml+engineer&p=1
+2026-05-12 11:26:19,583 - ERROR - Error scraping search page: HTTPSConnectionPool(host='www.rekrute.com', port=443): Max retries exceeded with url: /offres.html?q=ml+engineer&p=1 (Caused by NameResolutionError("HTTPSConnection(host='www.rekrute.com', port=443): Failed to resolve 'www.rekrute.com' ([Errno 11001] getaddrinfo failed)"))
+2026-05-12 11:26:19,652 - INFO - Found 0 jobs for 'ml engineer'
+2026-05-12 11:26:23,395 - INFO - Searching for: ai/ml engineer
+2026-05-12 11:26:23,497 - INFO - Scraping page 1 for 'ai/ml engineer'
+2026-05-12 11:26:23,633 - INFO - Scraping Rekrute: https://www.rekrute.com/offres.html?q=ai/ml+engineer&p=1
+2026-05-12 11:26:23,765 - ERROR - Error scraping search page: HTTPSConnectionPool(host='www.rekrute.com', port=443): Max retries exceeded with url: /offres.html?q=ai/ml+engineer&p=1 (Caused by NameResolutionError("HTTPSConnection(host='www.rekrute.com', port=443): Failed to resolve 'www.rekrute.com' ([Errno 11001] getaddrinfo failed)"))
+2026-05-12 11:26:23,849 - INFO - Found 0 jobs for 'ai/ml engineer'
+2026-05-12 11:26:29,621 - INFO - Searching for: deep learning engineer
+2026-05-12 11:26:29,668 - INFO - Scraping page 1 for 'deep learning engineer'
+2026-05-12 11:26:29,708 - INFO - Scraping Rekrute: https://www.rekrute.com/offres.html?q=deep+learning+engineer&p=1
+2026-05-12 11:26:29,815 - ERROR - Error scraping search page: HTTPSConnectionPool(host='www.rekrute.com', port=443): Max retries exceeded with url: /offres.html?q=deep+learning+engineer&p=1 (Caused by NameResolutionError("HTTPSConnection(host='www.rekrute.com', port=443): Failed to resolve 'www.rekrute.com' ([Errno 11001] getaddrinfo failed)"))
+2026-05-12 11:26:29,818 - INFO - Found 0 jobs for 'deep learning engineer'
+2026-05-12 11:26:32,936 - WARNING - No jobs found from Rekrute
+2026-05-12 11:26:32,939 - INFO - Starting Emploi.ma scraping...
+2026-05-12 11:26:32,940 - INFO - Searching for: data engineer
+2026-05-12 11:26:32,940 - INFO - Scraping page 1 for 'data engineer'
+2026-05-12 11:26:32,941 - INFO - Scraping Emploi.ma: https://www.emploi.ma/recherche?query=data+engineer&page=1
+2026-05-12 11:26:32,949 - ERROR - Error scraping search page: HTTPSConnectionPool(host='www.emploi.ma', port=443): Max retries exceeded with url: /recherche?query=data+engineer&page=1 (Caused by NameResolutionError("HTTPSConnection(host='www.emploi.ma', port=443): Failed to resolve 'www.emploi.ma' ([Errno 11001] getaddrinfo failed)"))
+2026-05-12 11:26:32,952 - INFO - Found 0 jobs for 'data engineer'
+2026-05-12 11:26:39,067 - INFO - Searching for: data scientist
+2026-05-12 11:26:39,069 - INFO - Scraping page 1 for 'data scientist'
+2026-05-12 11:26:39,071 - INFO - Scraping Emploi.ma: https://www.emploi.ma/recherche?query=data+scientist&page=1
+2026-05-12 11:26:39,125 - ERROR - Error scraping search page: HTTPSConnectionPool(host='www.emploi.ma', port=443): Max retries exceeded with url: /recherche?query=data+scientist&page=1 (Caused by NameResolutionError("HTTPSConnection(host='www.emploi.ma', port=443): Failed to resolve 'www.emploi.ma' ([Errno 11001] getaddrinfo failed)"))
+2026-05-12 11:26:39,126 - INFO - Found 0 jobs for 'data scientist'
+2026-05-12 11:26:43,428 - INFO - Searching for: machine learning engineer
+2026-05-12 11:26:43,544 - INFO - Scraping page 1 for 'machine learning engineer'
+2026-05-12 11:26:43,705 - INFO - Scraping Emploi.ma: https://www.emploi.ma/recherche?query=machine+learning+engineer&page=1
+2026-05-12 11:26:43,843 - ERROR - Error scraping search page: HTTPSConnectionPool(host='www.emploi.ma', port=443): Max retries exceeded with url: /recherche?query=machine+learning+engineer&page=1 (Caused by NameResolutionError("HTTPSConnection(host='www.emploi.ma', port=443): Failed to resolve 'www.emploi.ma' ([Errno 11001] getaddrinfo failed)"))
+2026-05-12 11:26:43,898 - INFO - Found 0 jobs for 'machine learning engineer'
+2026-05-12 11:26:49,874 - INFO - Searching for: ai engineer
+2026-05-12 11:26:49,888 - INFO - Scraping page 1 for 'ai engineer'
+2026-05-12 11:26:49,894 - INFO - Scraping Emploi.ma: https://www.emploi.ma/recherche?query=ai+engineer&page=1
+2026-05-12 11:26:49,987 - ERROR - Error scraping search page: HTTPSConnectionPool(host='www.emploi.ma', port=443): Max retries exceeded with url: /recherche?query=ai+engineer&page=1 (Caused by NameResolutionError("HTTPSConnection(host='www.emploi.ma', port=443): Failed to resolve 'www.emploi.ma' ([Errno 11001] getaddrinfo failed)"))
+2026-05-12 11:26:50,019 - INFO - Found 0 jobs for 'ai engineer'
+2026-05-12 11:26:53,587 - INFO - Searching for: python developer
+2026-05-12 11:26:53,587 - INFO - Scraping page 1 for 'python developer'
+2026-05-12 11:26:53,588 - INFO - Scraping Emploi.ma: https://www.emploi.ma/recherche?query=python+developer&page=1
+2026-05-12 11:26:53,598 - ERROR - Error scraping search page: HTTPSConnectionPool(host='www.emploi.ma', port=443): Max retries exceeded with url: /recherche?query=python+developer&page=1 (Caused by NameResolutionError("HTTPSConnection(host='www.emploi.ma', port=443): Failed to resolve 'www.emploi.ma' ([Errno 11001] getaddrinfo failed)"))
+2026-05-12 11:26:53,601 - INFO - Found 0 jobs for 'python developer'
+2026-05-12 11:26:57,286 - INFO - Searching for: data analyst
+2026-05-12 11:26:57,388 - INFO - Scraping page 1 for 'data analyst'
+2026-05-12 11:26:57,466 - INFO - Scraping Emploi.ma: https://www.emploi.ma/recherche?query=data+analyst&page=1
+2026-05-12 11:27:12,399 - ERROR - Error scraping search page: HTTPSConnectionPool(host='www.emploi.ma', port=443): Read timed out. (read timeout=10)
+2026-05-12 11:27:12,426 - INFO - Found 0 jobs for 'data analyst'
+2026-05-12 11:27:15,791 - INFO - Searching for: big data engineer
+2026-05-12 11:27:15,800 - INFO - Scraping page 1 for 'big data engineer'
+2026-05-12 11:27:15,800 - INFO - Scraping Emploi.ma: https://www.emploi.ma/recherche?query=big+data+engineer&page=1
+2026-05-12 11:27:31,494 - ERROR - Error scraping search page: HTTPSConnectionPool(host='www.emploi.ma', port=443): Read timed out. (read timeout=10)
+2026-05-12 11:27:31,495 - INFO - Found 0 jobs for 'big data engineer'
+2026-05-12 11:27:37,826 - INFO - Searching for: ml engineer
+2026-05-12 11:27:37,831 - INFO - Scraping page 1 for 'ml engineer'
+2026-05-12 11:27:37,831 - INFO - Scraping Emploi.ma: https://www.emploi.ma/recherche?query=ml+engineer&page=1
+2026-05-12 11:27:39,963 - ERROR - Error scraping search page: 404 Client Error: Not Found for url: https://www.emploi.ma/recherche?query=ml+engineer&page=1
+2026-05-12 11:27:39,972 - INFO - Found 0 jobs for 'ml engineer'
+2026-05-12 11:27:45,093 - INFO - Searching for: ai/ml engineer
+2026-05-12 11:27:45,094 - INFO - Scraping page 1 for 'ai/ml engineer'
+2026-05-12 11:27:45,100 - INFO - Scraping Emploi.ma: https://www.emploi.ma/recherche?query=ai/ml+engineer&page=1
+2026-05-12 11:27:47,493 - ERROR - Error scraping search page: 404 Client Error: Not Found for url: https://www.emploi.ma/recherche?query=ai/ml+engineer&page=1
+2026-05-12 11:27:47,501 - INFO - Found 0 jobs for 'ai/ml engineer'
+2026-05-12 11:27:51,219 - INFO - Searching for: deep learning engineer
+2026-05-12 11:27:51,221 - INFO - Scraping page 1 for 'deep learning engineer'
+2026-05-12 11:27:51,222 - INFO - Scraping Emploi.ma: https://www.emploi.ma/recherche?query=deep+learning+engineer&page=1
+2026-05-12 11:27:53,567 - ERROR - Error scraping search page: 404 Client Error: Not Found for url: https://www.emploi.ma/recherche?query=deep+learning+engineer&page=1
+2026-05-12 11:27:53,571 - INFO - Found 0 jobs for 'deep learning engineer'
+2026-05-12 11:27:57,196 - WARNING - No jobs found from Emploi.ma
+2026-05-12 11:27:57,214 - INFO - Starting Silver layer processing...
+2026-05-12 11:27:57,222 - INFO - Processing indeed data...
+2026-05-12 11:27:57,236 - WARNING - Source file not found: C:\Users\hp\OneDrive\Documents\Desktop\projet bigdata\job_market_bigdata\data\bronze\indeed_jobs.csv
+2026-05-12 11:27:57,288 - INFO - Processing linkedin data...
+2026-05-12 11:27:57,664 - INFO - Cleaning text data...
+2026-05-12 11:27:58,265 - INFO - Adding NLP features...
+2026-05-12 11:28:05,473 - ERROR - Error extracting keywords: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\hp/nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-05-12 11:28:05,479 - ERROR - Error extracting keywords: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\hp/nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-05-12 11:28:05,489 - ERROR - Error extracting keywords: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\hp/nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-05-12 11:28:05,500 - ERROR - Error extracting keywords: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\hp/nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-05-12 11:28:05,521 - ERROR - Error extracting keywords: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\hp/nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-05-12 11:28:05,530 - ERROR - Error extracting keywords: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\hp/nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-05-12 11:28:05,544 - ERROR - Error extracting keywords: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\hp/nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-05-12 11:28:05,554 - ERROR - Error extracting keywords: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\hp/nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-05-12 11:28:05,565 - ERROR - Error extracting keywords: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\hp/nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-05-12 11:28:05,577 - ERROR - Error extracting keywords: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\hp/nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-05-12 11:28:05,585 - ERROR - Error extracting keywords: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\hp/nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-05-12 11:28:05,598 - ERROR - Error extracting keywords: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\hp/nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-05-12 11:28:05,623 - ERROR - Error extracting keywords: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\hp/nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-05-12 11:28:05,638 - ERROR - Error extracting keywords: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\hp/nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-05-12 11:28:05,655 - ERROR - Error extracting keywords: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\hp/nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-05-12 11:28:05,665 - ERROR - Error extracting keywords: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\hp/nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-05-12 11:28:05,732 - ERROR - Error extracting keywords: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\hp/nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-05-12 11:28:05,792 - ERROR - Error extracting keywords: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\hp/nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-05-12 11:28:05,838 - ERROR - Error extracting keywords: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\hp/nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-05-12 11:28:05,848 - ERROR - Error extracting keywords: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\hp/nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-05-12 11:28:05,864 - ERROR - Error extracting keywords: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\hp/nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-05-12 11:28:05,879 - ERROR - Error extracting keywords: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\hp/nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-05-12 11:28:05,893 - ERROR - Error extracting keywords: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\hp/nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-05-12 11:28:05,908 - ERROR - Error extracting keywords: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\hp/nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-05-12 11:28:05,929 - ERROR - Error extracting keywords: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\hp/nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-05-12 11:28:05,973 - ERROR - Error extracting keywords: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\hp/nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-05-12 11:28:05,983 - ERROR - Error extracting keywords: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\hp/nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-05-12 11:28:05,993 - ERROR - Error extracting keywords: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\hp/nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-05-12 11:28:06,007 - ERROR - Error extracting keywords: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\hp/nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-05-12 11:28:06,043 - ERROR - Error extracting keywords: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\hp/nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-05-12 11:28:06,072 - ERROR - Error extracting keywords: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\hp/nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-05-12 11:28:06,110 - ERROR - Error extracting keywords: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\hp/nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-05-12 11:28:06,152 - ERROR - Error extracting keywords: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\hp/nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-05-12 11:28:06,188 - ERROR - Error extracting keywords: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\hp/nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-05-12 11:28:06,198 - ERROR - Error extracting keywords: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\hp/nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-05-12 11:28:06,209 - ERROR - Error extracting keywords: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\hp/nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-05-12 11:28:06,219 - ERROR - Error extracting keywords: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\hp/nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-05-12 11:28:06,229 - ERROR - Error extracting keywords: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\hp/nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-05-12 11:28:06,241 - ERROR - Error extracting keywords: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\hp/nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-05-12 11:28:06,252 - ERROR - Error extracting keywords: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\hp/nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-05-12 11:28:06,264 - ERROR - Error extracting keywords: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\hp/nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-05-12 11:28:06,279 - ERROR - Error extracting keywords: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\hp/nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-05-12 11:28:06,298 - ERROR - Error extracting keywords: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\hp/nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-05-12 11:28:06,310 - ERROR - Error extracting keywords: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\hp/nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-05-12 11:28:06,322 - ERROR - Error extracting keywords: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\hp/nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-05-12 11:28:06,331 - ERROR - Error extracting keywords: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\hp/nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-05-12 11:28:06,341 - ERROR - Error extracting keywords: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\hp/nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-05-12 11:28:06,361 - ERROR - Error extracting keywords: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\hp/nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-05-12 11:28:06,373 - ERROR - Error extracting keywords: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\hp/nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-05-12 11:28:06,385 - ERROR - Error extracting keywords: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\hp/nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-05-12 11:28:06,415 - ERROR - Error extracting keywords: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\hp/nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-05-12 11:28:06,482 - ERROR - Error extracting keywords: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\hp/nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-05-12 11:28:06,543 - ERROR - Error extracting keywords: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\hp/nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-05-12 11:28:06,595 - ERROR - Error extracting keywords: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\hp/nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-05-12 11:28:06,622 - ERROR - Error extracting keywords: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\hp/nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-05-12 11:28:06,630 - ERROR - Error extracting keywords: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\hp/nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-05-12 11:28:06,643 - ERROR - Error extracting keywords: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\hp/nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-05-12 11:28:06,662 - ERROR - Error extracting keywords: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\hp/nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-05-12 11:28:06,674 - ERROR - Error extracting keywords: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\hp/nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-05-12 11:28:06,689 - ERROR - Error extracting keywords: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\hp/nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-05-12 11:28:06,704 - ERROR - Error extracting keywords: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\hp/nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-05-12 11:28:06,740 - ERROR - Error extracting keywords: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\hp/nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-05-12 11:28:06,752 - ERROR - Error extracting keywords: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\hp/nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-05-12 11:28:06,762 - ERROR - Error extracting keywords: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\hp/nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-05-12 11:28:06,779 - ERROR - Error extracting keywords: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\hp/nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-05-12 11:28:06,793 - ERROR - Error extracting keywords: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\hp/nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-05-12 11:28:06,806 - ERROR - Error extracting keywords: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\hp/nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-05-12 11:28:06,815 - ERROR - Error extracting keywords: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\hp/nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-05-12 11:28:06,828 - ERROR - Error extracting keywords: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\hp/nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-05-12 11:28:06,840 - ERROR - Error extracting keywords: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\hp/nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-05-12 11:28:06,849 - ERROR - Error extracting keywords: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\hp/nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-05-12 11:28:06,899 - ERROR - Error extracting keywords: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\hp/nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-05-12 11:28:06,996 - ERROR - Error extracting keywords: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\hp/nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-05-12 11:28:07,042 - ERROR - Error extracting keywords: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\hp/nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-05-12 11:28:07,054 - ERROR - Error extracting keywords: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\hp/nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-05-12 11:28:07,065 - ERROR - Error extracting keywords: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\hp/nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-05-12 11:28:07,082 - ERROR - Error extracting keywords: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\hp/nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-05-12 11:28:07,103 - ERROR - Error extracting keywords: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\hp/nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-05-12 11:28:07,114 - ERROR - Error extracting keywords: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\hp/nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-05-12 11:28:07,129 - ERROR - Error extracting keywords: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\hp/nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-05-12 11:28:07,146 - ERROR - Error extracting keywords: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\hp/nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-05-12 11:28:07,163 - ERROR - Error extracting keywords: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\hp/nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-05-12 11:28:07,179 - ERROR - Error extracting keywords: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\hp/nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-05-12 11:28:07,191 - ERROR - Error extracting keywords: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\hp/nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-05-12 11:28:07,207 - ERROR - Error extracting keywords: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\hp/nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-05-12 11:28:07,215 - ERROR - Error extracting keywords: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\hp/nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-05-12 11:28:07,236 - ERROR - Error extracting keywords: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\hp/nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-05-12 11:28:07,248 - ERROR - Error extracting keywords: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\hp/nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-05-12 11:28:07,260 - ERROR - Error extracting keywords: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\hp/nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-05-12 11:28:07,274 - ERROR - Error extracting keywords: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\hp/nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-05-12 11:28:07,287 - ERROR - Error extracting keywords: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\hp/nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-05-12 11:28:07,340 - ERROR - Error extracting keywords: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\hp/nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-05-12 11:28:07,389 - ERROR - Error extracting keywords: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\hp/nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-05-12 11:28:07,421 - ERROR - Error extracting keywords: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\hp/nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-05-12 11:28:07,470 - ERROR - Error extracting keywords: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\hp/nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-05-12 11:28:07,490 - ERROR - Error extracting keywords: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\hp/nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-05-12 11:28:07,514 - ERROR - Error extracting keywords: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\hp/nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-05-12 11:28:07,531 - ERROR - Error extracting keywords: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\hp/nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-05-12 11:28:07,545 - ERROR - Error extracting keywords: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - 'C:\\Users\\hp/nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\share\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\lib\\nltk_data'
+    - 'C:\\Users\\hp\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2026-05-12 11:28:07,612 - INFO - Removing duplicates from 99 records...
+2026-05-12 11:28:07,680 - INFO - Removed 44 duplicate records
+2026-05-12 11:28:07,681 - INFO - Applying data quality validation...
+2026-05-12 11:28:07,684 - INFO - Starting data quality validation on 55 records...
+2026-05-12 11:28:07,689 - ERROR - Error processing linkedin: 'DataQualityValidator' object has no attribute '_validate_business_rules'
+2026-05-12 11:28:07,690 - INFO - Processing rekrute data...
+2026-05-12 11:28:07,690 - WARNING - Source file not found: C:\Users\hp\OneDrive\Documents\Desktop\projet bigdata\job_market_bigdata\data\bronze\rekrute_jobs.csv
+2026-05-12 11:28:07,691 - INFO - Processing emploi_ma data...
+2026-05-12 11:28:07,692 - WARNING - Source file not found: C:\Users\hp\OneDrive\Documents\Desktop\projet bigdata\job_market_bigdata\data\bronze\emploi_ma_jobs.csv
+2026-05-12 11:28:07,692 - INFO - Combining all source data...
+2026-05-12 11:28:07,693 - WARNING - No cleaned data files found
+2026-05-12 11:28:07,694 - INFO - Silver layer processing complete: 0 records processed
+2026-05-12 11:28:07,697 - INFO - Starting Gold layer analytics generation...
+2026-05-12 11:28:07,697 - ERROR - Silver layer data not found
+2026-05-12 11:28:07,698 - ERROR - No data available for analytics
+2026-05-12 11:28:07,705 - INFO - Starting SQL Server data loading...
+2026-05-12 11:28:08,754 - INFO - Database connection successful
+2026-05-12 11:28:09,131 - INFO - Jobs table created or already exists
+2026-05-12 11:28:09,138 - ERROR - Silver layer data not found: C:\Users\hp\OneDrive\Documents\Desktop\projet bigdata\job_market_bigdata\data\silver\all_sources_cleaned.csv
+2026-05-12 11:28:09,140 - INFO - Pipeline completed successfully in 1139.81 seconds
+2026-05-12 11:28:09,142 - INFO - Bronze: 99, Silver: 0, Gold: 0, Warehouse: 0

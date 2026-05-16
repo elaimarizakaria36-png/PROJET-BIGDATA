@@ -1,0 +1,78 @@
+version: '3.8'
+
+services:
+  # SQL Server Database
+  sqlserver:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    container_name: news_sqlserver
+    environment:
+      SA_PASSWORD: "NewsData@2026"
+      ACCEPT_EULA: "Y"
+      MSSQL_PID: "Express"
+    ports:
+      - "1433:1433"
+    volumes:
+      - sqlserver_data:/var/opt/mssql
+    networks:
+      - news_network
+    healthcheck:
+      test: ["CMD", "/opt/mssql-tools/bin/sqlcmd", "-S", "localhost", "-U", "sa", "-P", "NewsData@2026", "-Q", "SELECT 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  # Python App for Data Pipeline
+  news_pipeline:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: news_pipeline
+    depends_on:
+      sqlserver:
+        condition: service_healthy
+    environment:
+      SQL_SERVER: "sqlserver"
+      SQL_USER: "sa"
+      SQL_PASSWORD: "NewsData@2026"
+      SQL_DATABASE: "NewsDW"
+    volumes:
+      - ./data:/app/data
+      - ./logs:/app/logs
+    networks:
+      - news_network
+    command: python main.py
+    restart: unless-stopped
+
+  # Kafka for Real-time Streaming (Optional)
+  kafka:
+    image: confluentinc/cp-kafka:7.5.0
+    container_name: news_kafka
+    depends_on:
+      - zookeeper
+    environment:
+      KAFKA_BROKER_ID: 1
+      KAFKA_ZOOKEEPER_CONNECT: zookeeper:2181
+      KAFKA_ADVERTISED_LISTENERS: PLAINTEXT://kafka:9092
+      KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR: 1
+    ports:
+      - "9092:9092"
+    networks:
+      - news_network
+
+  # Zookeeper for Kafka Coordination
+  zookeeper:
+    image: confluentinc/cp-zookeeper:7.5.0
+    container_name: news_zookeeper
+    environment:
+      ZOOKEEPER_CLIENT_PORT: 2181
+    ports:
+      - "2181:2181"
+    networks:
+      - news_network
+
+volumes:
+  sqlserver_data:
+
+networks:
+  news_network:
+    driver: bridge

@@ -1,0 +1,122 @@
+[
+  {
+    "skill":"Programming Languages: R",
+    "count":154
+  },
+  {
+    "skill":"AI\/ML: Ai",
+    "count":153
+  },
+  {
+    "skill":"DevOps: Git",
+    "count":76
+  },
+  {
+    "skill":"Programming Languages: Python",
+    "count":76
+  },
+  {
+    "skill":"BI Tools: Excel",
+    "count":68
+  },
+  {
+    "skill":"Databases: Sql",
+    "count":67
+  },
+  {
+    "skill":"Programming Languages: Scala",
+    "count":58
+  },
+  {
+    "skill":"Cloud: Aws",
+    "count":45
+  },
+  {
+    "skill":"AI\/ML: Machine Learning",
+    "count":41
+  },
+  {
+    "skill":"Cloud: Azure",
+    "count":34
+  },
+  {
+    "skill":"Programming Languages: Java",
+    "count":34
+  },
+  {
+    "skill":"Programming Languages: Go",
+    "count":33
+  },
+  {
+    "skill":"Cloud: Docker",
+    "count":32
+  },
+  {
+    "skill":"Big Data: Spark",
+    "count":28
+  },
+  {
+    "skill":"Cloud: Gcp",
+    "count":28
+  },
+  {
+    "skill":"BI Tools: Tableau",
+    "count":27
+  },
+  {
+    "skill":"BI Tools: Power Bi",
+    "count":27
+  },
+  {
+    "skill":"Cloud: Kubernetes",
+    "count":24
+  },
+  {
+    "skill":"AI\/ML: Deep Learning",
+    "count":14
+  },
+  {
+    "skill":"Programming Languages: Javascript",
+    "count":14
+  },
+  {
+    "skill":"Data Science: Pytorch",
+    "count":13
+  },
+  {
+    "skill":"Big Data: Airflow",
+    "count":13
+  },
+  {
+    "skill":"Data Science: Tensorflow",
+    "count":12
+  },
+  {
+    "skill":"Big Data: Hadoop",
+    "count":11
+  },
+  {
+    "skill":"Data Science: Pandas",
+    "count":9
+  },
+  {
+    "skill":"Programming Languages: C#",
+    "count":8
+  },
+  {
+    "skill":"Data Science: Scikit-Learn",
+    "count":8
+  },
+  {
+    "skill":"DevOps: Jenkins",
+    "count":8
+  },
+  {
+    "skill":"Programming Languages: C++",
+    "count":8
+  },
+  {
+    "skill":"Big Data: Kafka",
+    "count":7
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "source": "all_sources",
+  "timestamp": "20260513_063441",
+  "record_count": 13,
+  "columns": [
+    "title",
+    "author",
+    "date",
+    "category",
+    "content",
+    "url",
+    "source"
+  ],
+  "date_range": {
+    "min": "2026-05-13",
+    "max": "2026-05-13"
+  }
+}

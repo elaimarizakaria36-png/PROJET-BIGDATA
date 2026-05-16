@@ -1,0 +1,34 @@
+[
+  {
+    "categories":"Programming",
+    "job_count":154
+  },
+  {
+    "categories":"AI\/ML",
+    "job_count":153
+  },
+  {
+    "categories":"Business Intelligence",
+    "job_count":86
+  },
+  {
+    "categories":"DevOps",
+    "job_count":77
+  },
+  {
+    "categories":"Cloud",
+    "job_count":71
+  },
+  {
+    "categories":"Databases",
+    "job_count":67
+  },
+  {
+    "categories":"Big Data",
+    "job_count":34
+  },
+  {
+    "categories":"Data Science",
+    "job_count":20
+  }
+]

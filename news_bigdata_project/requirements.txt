@@ -1,0 +1,12 @@
+pandas
+requests
+beautifulsoup4
+scrapy
+sqlalchemy
+pyodbc
+kafka-python
+apache-airflow
+langdetect
+nltk
+wordcloud
+python-dotenv
